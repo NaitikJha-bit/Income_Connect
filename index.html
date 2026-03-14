@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta name="google-site-verification" content="Aj8cr5fN4GRYd0NVs43rZPe6KL4yW7hWao_uPnEJ0cc" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Finance Opportunity</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+
+background:
+radial-gradient(circle at 30% 20%, rgba(255,0,0,0.8), transparent 40%),
+radial-gradient(circle at 80% 70%, rgba(255,30,30,0.7), transparent 40%),
+linear-gradient(135deg,#1a0000,#000);
+
+color:white;
+overflow-x:hidden;
+
+}
+
+/* glass */
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,0.2);
+border-radius:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.8);
+}
+
+/* hero */
+
+.hero{
+text-align:center;
+padding:90px 20px;
+}
+
+.hero h1{
+font-size:42px;
+background:linear-gradient(90deg,#ff0000,#ff7070);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:10px;
+opacity:0.85;
+}
+
+/* container */
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+/* titles */
+
+.title{
+text-align:center;
+font-size:30px;
+margin:50px 0 20px;
+color:#ff4b4b;
+}
+
+/* grid */
+
+.grid{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+/* cards */
+
+.card{
+width:260px;
+padding:30px;
+text-align:center;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 30px rgba(255,0,0,0.7);
+}
+
+.card img{
+width:60px;
+margin-bottom:15px;
+filter:invert(1);
+}
+
+/* BUTTON */
+
+.btn{
+
+display:inline-block;
+padding:15px 30px;
+margin:10px;
+border-radius:50px;
+
+background:rgba(255,0,0,0.25);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,0.3);
+
+color:#00aaff;
+
+font-size:18px;
+
+text-decoration:none;
+
+transition:0.35s;
+
+box-shadow:
+0 0 15px rgba(255,0,0,0.7),
+inset 0 0 10px rgba(255,255,255,0.1);
+
+animation:buttonGlow 3s infinite alternate;
+
+}
+
+.btn:hover{
+
+transform:scale(1.1);
+
+background:rgba(255,0,0,0.35);
+
+box-shadow:0 0 30px red,0 0 60px rgba(255,0,0,0.6);
+
+}
+
+@keyframes buttonGlow{
+0%{box-shadow:0 0 10px red;}
+100%{box-shadow:0 0 30px red;}
+}
+
+/* earnings */
+
+.earnings{
+text-align:center;
+padding:40px;
+}
+
+.counter{
+font-size:42px;
+font-weight:bold;
+color:#00aaff;
+}
+
+/* qr */
+
+.qr{
+text-align:center;
+padding:40px;
+}
+
+.qr img{
+width:220px;
+margin-top:20px;
+border-radius:10px;
+}
+
+/* address */
+
+.address{
+text-align:center;
+padding:30px;
+font-size:16px;
+}
+
+/* footer */
+
+footer{
+background:#050505;
+text-align:center;
+padding:20px;
+margin-top:40px;
+font-size:14px;
+}
+
+/* floating */
+
+.float{
+position:fixed;
+right:20px;
+bottom:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.float a{
+
+width:60px;
+height:60px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+border-radius:50%;
+
+background:rgba(255,0,0,0.3);
+
+color:#00aaff;
+
+font-size:24px;
+
+text-decoration:none;
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,0.3);
+
+box-shadow:0 0 20px red;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>पार्ट टाइम जॉब का शानदार अवसर</h1>
+
+<p>फाइनेंस के क्षेत्र में घर बैठे कमाई का मौका</p>
+
+<a class="btn" href="tel:+916206302699">📞 Call Now</a>
+<a class="btn" href="https://wa.me/916206302699">💬 WhatsApp</a>
+
+</div>
+
+<div class="container">
+
+<h2 class="title">संभावित कमाई</h2>
+
+<div class="earnings glass">
+
+<p>लोग इस अवसर से कमा रहे हैं</p>
+
+<div class="counter" id="money">₹0</div>
+
+</div>
+
+<h2 class="title">काम के फायदे</h2>
+
+<div class="grid">
+
+<div class="card glass">
+<img src="https://cdn-icons-png.flaticon.com/512/992/992700.png">
+<h3>सप्ताह में</h3>
+<p>2-3 घंटे काम</p>
+</div>
+
+<div class="card glass">
+<img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png">
+<h3>घर बैठे</h3>
+<p>काम करने का मौका</p>
+</div>
+
+<div class="card glass">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png">
+<h3>असीमित कमाई</h3>
+<p>कमाई की कोई सीमा नहीं</p>
+</div>
+
+</div>
+
+<h2 class="title">QR Code से संपर्क करें</h2>
+
+<div class="qr glass">
+
+<p>QR Code स्कैन करें</p>
+
+<img src="qr.png">
+
+<br>
+
+<a class="btn" href="qr.png" download>⬇ Download QR</a>
+
+<button class="btn" onclick="shareQR()">📤 Share QR</button>
+
+</div>
+
+
+<h2 class="title">Advertisement</h2>
+
+<div class="qr glass">
+
+<img src="ad.png">
+
+<br>
+
+<a class="btn" href="ad.png" download>⬇ Download Ad</a>
+
+<button class="btn" onclick="shareAd()">📤 Share Ad</button>
+
+</div>
+
+
+<div class="address glass">
+
+📍 चौथा तल्ला, शिप्रा प्लाजा, प्लॉट नं-07, खाता नं-57  
+<br>
+आशियाना-दीघा रोड, ललिता अपार्टमेंट के नजदीक  
+<br>
+पटना - 800025
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Finance Opportunity | All Rights Reserved
+
+</footer>
+
+<div class="float">
+
+<a href="tel:+916206302699">📞</a>
+<a href="https://wa.me/916206302699">💬</a>
+
+</div>
+
+<script>
+
+/* earning counter */
+
+let counter=document.getElementById("money")
+
+let value=0
+
+let target=20000
+
+let step=200
+
+function runCounter(){
+
+value+=step
+
+if(value>target){
+
+value=0
+
+}
+
+counter.innerHTML="₹"+value.toLocaleString()
+
+}
+
+setInterval(runCounter,80)
+
+/* share qr */
+
+function shareQR(){
+
+if(navigator.share){
+
+navigator.share({
+title:"Finance Opportunity",
+text:"Check this opportunity",
+url:window.location.href
+})
+
+}else{
+
+alert("Sharing not supported")
+
+}
+
+}
+
+/* share ad */
+
+function shareAd(){
+
+if(navigator.share){
+
+navigator.share({
+title:"Finance Advertisement",
+text:"Check this advertisement",
+url:window.location.href
+})
+
+}else{
+
+alert("Sharing not supported")
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
